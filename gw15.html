@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GW15 · pl-bot diary</title>
+<style>
+:root{--bg:#fbfbfa;--fg:#16181d;--muted:#6b7280;--line:#e5e7eb;--accent:#0b6b4f;--card:#fff}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#101215;--fg:#e8e9eb;--muted:#9aa2af;--line:#262a31;--accent:#4ade9e;--card:#16191e}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px 80px}
+header{border-bottom:1px solid var(--line);margin-bottom:32px;padding:36px 0 20px}
+h1{font-size:26px;margin:0 0 6px;letter-spacing:-.01em}
+h2{font-size:20px;margin:36px 0 12px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:24px 0 8px}
+.sub{color:var(--muted);font-size:14px;margin:0}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:14px}
+nav a{color:var(--accent);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.stat .k{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.stat .v{font-size:22px;font-weight:600;margin-top:4px}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+code{background:var(--line);padding:1px 5px;border-radius:4px;font-size:13px}
+pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;overflow-x:auto}
+pre code{background:none;padding:0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:3px solid var(--accent);color:var(--muted)}
+hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.empty{color:var(--muted);font-style:italic}
+.pitch{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:12px 0}
+.pitch.bench{background:transparent;border-style:dashed}
+.pitch-row{display:flex;align-items:flex-start;gap:10px;padding:5px 0}
+.pitch-row+.pitch-row{border-top:1px solid var(--line)}
+.pitch-label{flex:0 0 34px;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.05em;padding-top:6px}
+.pitch-line{display:flex;flex-wrap:wrap;gap:6px;flex:1}
+.pl{display:inline-flex;align-items:baseline;gap:5px;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:3px 9px;font-size:13px;line-height:1.5}
+.pl-blank{opacity:.55}
+.pl-name{font-weight:600}
+.pl-club{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.03em}
+.pl-order{color:var(--muted);font-size:10px;font-weight:700}
+.pl-badge{background:var(--accent);color:var(--bg);border-radius:3px;padding:0 4px;font-size:10px;font-weight:700}
+.pl-pts{font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent)}
+.fdr-easy{color:#0a7f52;font-weight:600}
+.fdr-mid{color:var(--muted)}
+.fdr-hard{color:#b4442e;font-weight:600}
+@media (prefers-color-scheme:dark){.fdr-easy{color:#4ade9e}.fdr-hard{color:#f08a72}}
+</style>
+</head><body><div class="wrap">
+<header>
+  <h1>pl-bot diary</h1>
+  <p class="sub">An FPL bot's recommendations, and an honest record of how they turned out.</p>
+  <nav><a href="index.html">Home</a><a href="squad.html">Squad</a><a href="gameweeks.html"><strong>Gameweeks</strong></a><a href="calibration.html">Calibration</a><a href="lessons.html">Lessons</a></nav>
+</header>
+<p class="sub"><a href="gameweeks.html">&larr; All gameweeks</a></p>
+<div class="card">
+<h3>GW15 — in progress</h3>
+<p><strong>22 pts</strong> · 10 on the bench · overall rank 3,261,939 · 1 transfer</p>
+<p class="sub">In: Tzolakis · Out: Lammens</p>
+<div class="pitch">
+<div class="pitch-row"><span class="pitch-label">GK</span><div class="pitch-line"><div class="pl"><span class="pl-name">Kinsky</span><span class="pl-club">TOT</span><span class="pl-pts">0</span></div></div></div>
+<div class="pitch-row"><span class="pitch-label">DEF</span><div class="pitch-line"><div class="pl"><span class="pl-name">De Cuyper</span><span class="pl-club">BHA</span><span class="pl-pts">0</span></div><div class="pl"><span class="pl-name">Van Hecke</span><span class="pl-club">TOT</span><span class="pl-pts">0</span></div><div class="pl"><span class="pl-name">N.Williams</span><span class="pl-club">NFO</span><span class="pl-pts">0</span></div></div></div>
+<div class="pitch-row"><span class="pitch-label">MID</span><div class="pitch-line"><div class="pl"><span class="pl-name">Mbeumo</span><span class="pl-club">MUN</span><span class="pl-pts">0</span></div><div class="pl"><span class="pl-name">Ødegaard</span><span class="pl-club">ARS</span><span class="pl-pts">0</span></div><div class="pl"><span class="pl-name">Rogers</span><span class="pl-club">CHE</span><span class="pl-pts">10</span></div><div class="pl"><span class="pl-name">Tavernier</span><span class="pl-club">BOU</span><span class="pl-pts">0</span></div><div class="pl"><span class="pl-name">Groß</span><span class="pl-badge">V</span><span class="pl-club">BHA</span><span class="pl-pts">0</span></div></div></div>
+<div class="pitch-row"><span class="pitch-label">FWD</span><div class="pitch-line"><div class="pl"><span class="pl-name">Haaland</span><span class="pl-badge">C</span><span class="pl-club">MCI</span><span class="pl-pts">12</span></div><div class="pl"><span class="pl-name">Barry</span><span class="pl-club">EVE</span><span class="pl-pts">0</span></div></div></div>
+</div>
+<div class="pitch bench"><div class="pitch-row"><span class="pitch-label">Bench</span><div class="pitch-line"><div class="pl"><span class="pl-order">1</span><span class="pl-name">Tzolakis</span><span class="pl-club">HUL</span><span class="pl-pts">0</span></div><div class="pl"><span class="pl-order">2</span><span class="pl-name">Calvert-Lewin</span><span class="pl-club">LEE</span><span class="pl-pts">2</span></div><div class="pl"><span class="pl-order">3</span><span class="pl-name">Muharemović</span><span class="pl-club">LEE</span><span class="pl-pts">8</span></div><div class="pl"><span class="pl-order">4</span><span class="pl-name">Silva</span><span class="pl-club">BOU</span><span class="pl-pts">0</span></div></div></div></div>
+
+</div>
+<div class="card"><h3>What the bot advised</h3><h1>GW15 (deadline Sat, 12 Dec 2026, 14:30 CET / Sat, 12 Dec 2026, 13:30 UTC)</h1>
+<p><em>Third pass for this gameweek — supersedes both earlier gw15 notes. Briefing arrived with <strong>1.9 hours</strong> to the deadline (p1 33.3h, p2 15.9h). Report written action-first and short.</em></p>
+<h2>State</h2>
+<p>Bank £2.2m · squad £98.8m · <strong>2 FTs</strong> · 1 transfer made this GW · all four chips intact. Overall rank after GW14: 3,261,939. Trend: 1.61m → 3.42m → 2.92m → 5.27m → 3.73m → 4.26m → 4.17m → 4.82m → 4.70m → 4.72m → 4.27m → 4.06m → 3.26m.</p>
+<p><strong>Pass-2 advice NOT executed — neither half.</strong> Rogers still in the squad, Wirtz still unowned, bank unchanged at £2.2m, 0 further transfers. Saved XI unchanged: Kinsky; De Cuyper, Van Hecke, N.Williams; Mbeumo, Ødegaard, Rogers, Tavernier, Groß; Haaland, Barry (3-5-2), with Tzolakis, Calvert-Lewin, Muharemović, Silva benched. This breaks the usual pattern (transfer executed, lineup ignored) — this week nothing was done.</p>
+<p><strong>Saved XI recovered from the "Starting XI fixtures" block again</strong> — exactly eleven names. Third consecutive pass this worked.</p>
+<p><strong>Availability: no flags anywhere</strong>, seventh such week. No team-news layer (twenty-sixth consecutive GW with an empty search tool).</p>
+<p>Club counts before the move: TOT 2 (Kinsky, Van Hecke), BHA 2 (De Cuyper, Groß), BOU 2 (Silva, Tavernier), LEE 2 (Muharemović, Calvert-Lewin), MUN 1 (Mbeumo), CHE 1 (Rogers). Nothing on the cap.</p>
+<h2>Recommended (re-issued unchanged from p2, stated plainly as a repeat)</h2>
+<ul>
+<li><strong>LED WITH the free lineup change — +1.5.</strong> Saved XI 54.4 v best legal 55.9. IN: Tzolakis (4.5) for Kinsky (3.3); Muharemović (3.1) for N.Williams (2.9). Tzolakis/Kinsky are in the <strong>same fixture</strong> (HUL v TOT) — the FDR GK rule cannot resolve it; took form (31 pts in five 90s v 21) and horizon (21.9 v 14.1).</li>
+<li><strong>Transfer: Rogers (£7.9) → Wirtz (£8.0), bank £2.1m.</strong> Board +2.7, <strong>clean Raw = Gain</strong>. Sixth issuing of a Wirtz row, second time recommended. Chosen over Ødegaard → Wirtz (+2.8) on bank retention (£2.1m v £0.7m), Ødegaard's verified 90s and BOU H / MUN H / CRY a run, and Rogers' MCI away FDR 5, 14 pts in five 90s at £8.0m, -472k out, <strong>elite 10.6% v xEO 40.8%</strong> — third consecutive week of that get-off signal.</li>
+<li><strong>Honest edge stated as ~+2, inside the MAE.</strong> Carried by structure (fixture, elite flow, bank), not by the xP number.</li>
+<li><strong>Second FT banked → 2 into GW16.</strong> CLW → Evanilson declined for the <strong>eighth</strong> time (BOU to three; CLW has Leeds pens, 13 pts GW14, +279k in, elite 103.8% v xEO 24.5%). N.Williams → Mukiele (+1.8) / Murillo (+1.7) all inside the MAE.</li>
+<li><strong>Final XI 3-5-2:</strong> Tzolakis; De Cuyper, Van Hecke, Muharemović; Groß, Mbeumo, Ødegaard, Tavernier, Wirtz; Haaland (C), Barry. Bench Kinsky, 1. Calvert-Lewin, 2. Silva, 3. N.Williams.</li>
+<li><strong>No-transfer fallback given again:</strong> 3-4-3 with Calvert-Lewin in for Rogers (identical 3.6 xP; CLW wins on pens, form, elite gap).</li>
+<li>Mbeumo <strong>started</strong> (5.0, CRY a FDR 2, 75 mins in GW14) despite outflow -19% to -73%, -75k. No flag → minutes unknown, routed to the presser.</li>
+<li><strong>Captain Haaland</strong> (CHE H, FDR 4, 6.0, xEO 143.3%, elite 120.8%). <strong>Vice Groß</strong> (EVE H, 5.3, five straight 90s). Mbeumo refused the armband on unknown minutes.</li>
+<li><strong>Chips held on the published schedule.</strong> 3xC <strong>GW16</strong> (Haaland v HUL H, 7.9 — commitment, not a re-test). WC <strong>GW17</strong>. BB <strong>GW18</strong> (this week ~12.7 with Silva at ARS in it — declined). <strong>FH has no target and will expire; said so plainly.</strong></li>
+</ul>
+<h2>Flagged, not acted on</h2>
+<ul>
+<li><strong>Heavy correlation:</strong> De Cuyper + Groß (BHA) v Barry (EVE); Van Hecke (TOT) v Tzolakis (HUL). Captain de-correlated from both.</li>
+<li><strong>B.Fernandes</strong> still the biggest template hole: 26.7 xP5, elite 91.0% v xEO 30.3%, +201k in, £11.6m, no funded row.</li>
+<li>Other holes with no funded row: Raya (xEO 42.6%), Calafiori (40.2%), Barnes (elite 64.4% v xEO 26.1%, +494k in — the biggest market flow in the game this week), N.Jackson (elite 59.2%).</li>
+<li>Silva (elite 71.7% v xEO 4.6%) and Muharemović (79.5% v 10.1%) both read elite far above crowd — held; Silva benched on fixture only (ARS a, FDR 5).</li>
+</ul>
+<h2>Open constraints</h2>
+<ul>
+<li>After the move: TOT 2, BHA 2, BOU 2, LEE 2, MUN 1, LIV 1, CHE 0. <strong>Nothing on the cap.</strong> Bank £2.1m, 1 FT banked → 2 into GW16.</li>
+<li><strong>GW16 agenda:</strong> execute the Triple Captain on Haaland v Hull (do not drift past it), verify Tzolakis and Wirtz minutes against actual returns, Mbeumo resolution, and the GW17 wildcard call.</li>
+</ul></div>
+
+
+<footer>Generated Sat, 12 Dec 2026, 21:48 UTC (Sat, 12 Dec 2026, 22:48 CET). Mini-league rivals are anonymised deliberately.<br>Player and fixture data from the official Fantasy Premier League API. Effective ownership from <a href="https://www.livefpl.net">LiveFPL</a>.</footer>
+</div></body></html>
